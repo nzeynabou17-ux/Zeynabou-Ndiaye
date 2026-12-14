@@ -1,2 +1,2 @@
 # Zeynabou-Ndiaye
-bonjour je suis développeur
+bonjour je suis développeuse
